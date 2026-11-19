@@ -22,6 +22,8 @@ The same algorithm is then applied to ERA5 drainage curves (2020–2025, 0.25°)
 | 9.3 | EOF-based clustering (functional PCA + k-means): PC1 and PC2 (92.3% of the variance) → k-means with 4 groups, compared with Section 7.3 and with the paper |
 | 9.4–9.10 | The same EOF analysis for North America, Europe, Africa, Asia, Oceania and the globe, plus a summary table across regions |
 
+See [`notes/author_vs_ERA5.md`](notes/author_vs_ERA5.md) for a point-by-point comparison between the ERA5 sections and the authors' method.
+
 ## Repository layout
 
 ```
@@ -32,6 +34,8 @@ Aerial-rivers/
 ├── Figures/                     Figures produced by the notebook (Fig2_GLEAMGPM.png, Fig3_GLEAMGPM.png, ERA5 figures per continent, EOF figures, etc.)
 ├── Original_code_from_authors/  Original code and data from the paper's authors (see below)
 ├── Paper/                       The paper PDF is not in the repo (see the DOI above); Zenodo/ holds the paper's moisture-tracking code
+├── notes/
+│   └── author_vs_ERA5.md        What our ERA5 reproduction (Sections 7–9) does the same as / differently from the authors, and whether the authors' turning-point method still applies
 ├── data/                        ERA5 drainage curves and other data; data files are not in the repo, see data/README.md
 └── scripts/                     Script that splits the .nc files in data/ into per-continent CSVs
 ```

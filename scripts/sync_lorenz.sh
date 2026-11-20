@@ -9,9 +9,9 @@
 LOCAL=/Users/peterchang/Projects/Geography/
 REMOTE=lorenz:/data92/PeterChang/Geography/
 DRY="--dry-run"; [ "$1" = "run" ] && DRY=""
-OPTS=(-av --update --itemize-changes $DRY
+OPTS=(-av --update --omit-dir-times --itemize-changes $DRY
   --exclude='.git/' --exclude='*.nc' --exclude='*.log'
   --exclude='.DS_Store' --exclude='__pycache__/' --exclude='.ipynb_checkpoints/'
   --exclude='Aerial-rivers/data/drainage_xy_by_continent/divided_data/*.csv')
 echo "=== MacBook -> Lorenz ==="; rsync "${OPTS[@]}" "$LOCAL" "$REMOTE"
-echo "=== Lorenz -> MacBook ==="; rsync "${OPTS[@]}" --exclude='*.sh' "$REMOTE" "$LOCAL"
+echo "=== Lorenz -> MacBook ==="; rsync "${OPTS[@]}" --exclude='*.sh' --prune-empty-dirs "$REMOTE" "$LOCAL"

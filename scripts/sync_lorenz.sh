@@ -1,4 +1,8 @@
 #!/bin/bash
+# [2026-12-11] 已停用：Lorenz 的 Geography 改成 git checkout（PeterChang1023/Geography），各機器改用 git pull/push 同步。
+# 要恢復同步就刪掉下面兩行。
+echo "sync_lorenz.sh 已停用：請改用 git pull / git push 同步 Geography。" >&2
+exit 1
 # 雙向同步 MacBook Geography <-> Lorenz /data92/PeterChang/Geography（在 MacBook 上執行）
 # 腳本本身只放 Lorenz 和 GitHub，MacBook 上不留，用法：
 #   ssh lorenz cat /data92/PeterChang/Geography/scripts/sync_lorenz.sh | bash -s        # dry-run，只列出

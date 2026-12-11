@@ -38,3 +38,17 @@ _old/
 _old_scripts/
 *.bak
 *~
+
+# ===== GIS 資料 / HydroSHEDS 原始資料與圖 =====
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.cpg
+*.qix
+*.gpkg
+*.shp.xml
+HydroSHEDS/Data/
+HydroSHEDS/Figures/

@@ -52,3 +52,7 @@ _old_scripts/
 *.shp.xml
 HydroSHEDS/Data/
 HydroSHEDS/Figures/
+
+# ===== 作者 toy model 程式與輸出（未公開，不上傳） =====
+Aerial-rivers/toy_model/
+Aerial-rivers/toy_model_output/
